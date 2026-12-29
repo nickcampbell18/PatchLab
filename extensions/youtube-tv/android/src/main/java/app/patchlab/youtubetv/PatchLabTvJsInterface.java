@@ -62,6 +62,8 @@ public final class PatchLabTvJsInterface implements CobaltJavaScriptAndroidObjec
             rydLoadedCount.incrementAndGet();
         } else if ("dearrow".equals(kind)) {
             deArrowAppliedCount.incrementAndGet();
+        } else {
+            Log.i(TAG, "PatchLab TV event: " + kind);
         }
     }
 
